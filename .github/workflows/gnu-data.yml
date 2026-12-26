@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches:
+    - main
+  workflow_dispatch:
+  schedule:
+  - cron: "0 2,14 * * *"
+
+jobs:
+  gnu:
+    name: Process the GNU test results
+    permissions:
+      contents: write
+    uses: uutils/uutils-tracking/.github/workflows/gnu-tracking.yml@main
+    with:
+      repo: uutils/util-linux
+      workflow: run-gnu-test.yml
+      branch: main
+      summary-file: gnu-result.json
+      full-result-artifact: gnu-full-result
+      full-result-file: gnu-full-result.json
