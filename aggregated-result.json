@@ -1,0 +1,103 @@
+{
+  "cal": {
+    "January 1753: 3w": "FAIL",
+    "January 1753: m3w": "FAIL",
+    "September 1752": "SKIP",
+    "Year 2147483646": "SKIP",
+    "color": "SKIP",
+    "color with week numbers": "SKIP",
+    "month": "SKIP",
+    "vertical": "SKIP",
+    "week number corner cases: 3mjw": "FAIL",
+    "week number corner cases: 3mw": "FAIL",
+    "week number corner cases: 3sjw": "FAIL",
+    "week number corner cases: 3sw": "FAIL",
+    "week number corner cases: ymjw": "FAIL",
+    "week number corner cases: ymw": "FAIL",
+    "week number corner cases: ysjw": "FAIL",
+    "week number corner cases: ysw": "FAIL",
+    "week number given as argument": "SKIP",
+    "year: 5": "FAIL",
+    "year: 6": "FAIL",
+    "year: auto": "FAIL",
+    "year: ym": "FAIL",
+    "year: ymj": "FAIL",
+    "year: ymjw": "FAIL",
+    "year: ymw": "FAIL",
+    "year: ys": "FAIL",
+    "year: ysj": "FAIL",
+    "year: ysjw": "FAIL",
+    "year: ysw": "FAIL"
+  },
+  "dmesg": {
+    "cid-json": "SKIP",
+    "cid-kmsg-colors": "SKIP",
+    "cid-kmsg-decode": "SKIP",
+    "cid-kmsg-delta": "SKIP",
+    "cid-kmsg-facilities": "SKIP",
+    "cid-kmsg-indentation": "SKIP",
+    "cid-kmsg-json": "SKIP",
+    "cid-kmsg-levels": "SKIP",
+    "cid-kmsg-limit": "SKIP",
+    "colors": "SKIP",
+    "decode": "SKIP",
+    "delta": "SKIP",
+    "facilities": "SKIP",
+    "indentation": "SKIP",
+    "json": "SKIP",
+    "kmsg-file": "SKIP",
+    "levels": "SKIP",
+    "limit": "SKIP",
+    "timestamp-format": "SKIP"
+  },
+  "hexdump": {
+    "format-strings": "SKIP",
+    "highlighting": "SKIP"
+  },
+  "lscpu": {
+    "lscpu: arm-A510-A710-A715-X3": "FAIL",
+    "lscpu: armv7": "FAIL",
+    "lscpu: loongarch-kvm_on_loongson_3c6000": "FAIL",
+    "lscpu: loongarch-loongson_3a5000_hv": "FAIL",
+    "lscpu: ppc-qemu": "FAIL",
+    "lscpu: ppc64-POWER7": "FAIL",
+    "lscpu: ppc64-POWER7-64cpu": "FAIL",
+    "lscpu: rv64-linux": "FAIL",
+    "lscpu: rv64-milkvpioneer": "FAIL",
+    "lscpu: rv64-visionfive2": "FAIL",
+    "lscpu: s390-kvm": "FAIL",
+    "lscpu: s390-lpar": "FAIL",
+    "lscpu: s390-lpar-drawer": "FAIL",
+    "lscpu: s390-nested-virt": "FAIL",
+    "lscpu: s390-zvm": "FAIL",
+    "lscpu: sparc64": "FAIL",
+    "lscpu: vbox-win": "FAIL",
+    "lscpu: vmware_fpe": "FAIL",
+    "lscpu: x86_64-64cpu": "FAIL",
+    "lscpu: x86_64-64cpu-linux6.2": "FAIL",
+    "lscpu: x86_64-dell_e4310": "FAIL",
+    "lscpu: x86_64-epyc_7451": "FAIL"
+  },
+  "lslocks": {
+    "flock": "SKIP"
+  },
+  "lsmem": {
+    "lsmem: s390-zvm-6g": "FAIL",
+    "lsmem: x86_64-16g": "FAIL"
+  },
+  "lsns": {
+    "-Q, --filter option": "SKIP",
+    "NETNSID compare to ip-link": "SKIP",
+    "NSFS for ip-netns-add": "SKIP",
+    "find an isolated net namespace via socket": "SKIP",
+    "list the namespace pointed by a file descriptor": "SKIP",
+    "ownership and hierarchy": "SKIP"
+  },
+  "rename": {
+    "basic check": "PASS",
+    "exit codes": "PASS",
+    "overwrite": "PASS",
+    "subdir check": "PASS",
+    "symlink check": "PASS"
+  }
+}
